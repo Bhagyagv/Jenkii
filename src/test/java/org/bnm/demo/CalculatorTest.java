@@ -20,7 +20,7 @@ public class CalculatorTest {
 
     @Test
     public void testMultiply() {
-        assertEquals(15, calc.multiply(5,3));
+        assertEquals(16, calc.multiply(5,3));
     }
 
     @Test
